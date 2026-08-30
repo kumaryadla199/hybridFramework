@@ -1,0 +1,20 @@
+{
+  "name": "hybrid",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.3.0",
+    "@types/pg": "^8.23.1"
+  },
+  "dependencies": {
+    "excel": "^1.0.1",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.23.0",
+    "xlsx": "^0.18.5"
+  }
+}

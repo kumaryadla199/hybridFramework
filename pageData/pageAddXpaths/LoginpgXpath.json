@@ -1,0 +1,7 @@
+{
+    "welxpath":"//h1[text()='Welcome Back']",
+    "signtextXpath":"//p[text()='Sign in to access your employee dashboard']",
+    "xtestbox":"//input[starts-with(@type,'em')]",
+    "xpass":"//input[@type='password']",
+    "xsignbu":"//span[contains(text(),'Sign')]"
+}

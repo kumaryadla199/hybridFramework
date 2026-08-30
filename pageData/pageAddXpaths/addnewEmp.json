@@ -1,0 +1,21 @@
+{
+    "xfname":"#first_name",
+    "xlname":"#last_name",
+    "xpnum":"#phone_number",
+    "xbgroupdrp":"#blood_group",
+    "xproledrp":"#role",
+    "xdobcal":"#dob",
+    "xmonthdrp":".react-datepicker__month-select",    
+    "xyeardrp":".react-datepicker__year-select",
+    "gday":"Choose Wednesday, June 28th, 2000",
+    "xdojoincal":"#date_of_joining",
+    "xmonthjoindrp":".react-datepicker__month-select",
+    "xyearjoindrp":".react-datepicker__year-select",
+    "gjoinday":"Choose Monday, August 31st, 2026",
+    "xscroll":"//div[@style='text-align: center; padding: 20px;']",
+    "xfile":"#profile-upload",
+    "xcurradd":"#current_address",
+    "xchebox":"//input[@type='checkbox']",
+    "xrevandsave":"//button[starts-with(@type,'sub')]"
+
+}
